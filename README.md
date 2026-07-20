@@ -20,6 +20,13 @@ Senior design project (ELE 495) at TOBB University of Economics and Technology. 
 
 ![Field test](assets/field-test.jpeg)
 
+## Scoring System (Independent Hoop Unit)
+
+The basketball hoop is a separate, independent unit from the robot itself — 3D-printed for a low-cost, custom-fit design.
+
+- **Score detection:** 5 pairs of laser sensors mounted around the hoop opening provide high-accuracy shot counting
+- **Communication:** The hoop unit communicates with the robot wirelessly using the **ESP-NOW** protocol
+
 ## Low-Cost & Eco-Friendly Design
 
 BasketBot was intentionally built with a low budget and repurposed waste materials wherever possible:
