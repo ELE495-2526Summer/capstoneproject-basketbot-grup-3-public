@@ -20,6 +20,14 @@ Senior design project (ELE 495) at TOBB University of Economics and Technology. 
 
 ![Field test](assets/field-test.jpeg)
 
+## Low-Cost & Eco-Friendly Design
+
+BasketBot was intentionally built with a low budget and repurposed waste materials wherever possible:
+
+- The **catapult scoop** is made from a reused plastic PET bottle
+- The **catapult arm** is built from waste plastic material
+- The overall design favors affordable, off-the-shelf electronics over custom-fabricated parts, keeping both cost and material waste low
+
 ## Repository Structure
 
 ```
