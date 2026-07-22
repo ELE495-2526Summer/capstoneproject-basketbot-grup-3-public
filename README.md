@@ -8,7 +8,7 @@ Senior design project (ELE 495) at TOBB University of Economics and Technology. 
 
 ## Demo Video
 
-[Watch the demo video](PASTE_VIDEO_LINK_HERE)
+[Watch the demo video](https://youtube.com/shorts/IvoNGjj8jA4?si=2sUGrFHcM0ds3GrV)
 
 ## How It Works
 
